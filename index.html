@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andika Putra Kharisma | Portofolio</title>
+
+<style>
+:root {
+    --bg:#47143a;
+    --card:#1e293b;
+    --accent:#22c55e;
+    --secondary:#38bdf8;
+    --text:#f1f5f9;
+    --dim:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:20px;
+}
+
+nav a{
+    color:var(--text);
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:90vh;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:4rem;
+    color:var(--accent);
+}
+
+.hero-text h2{
+    font-size:1.5rem;
+    margin:10px 0;
+    color:var(--secondary);
+}
+
+.hero-img img{
+    width:280px;
+    height:280px;
+    border-radius:20px;
+    border:3px solid var(--accent);
+    object-fit:cover;
+}
+
+.section{
+    padding:80px 0;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    border-radius:12px;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.contact{
+    margin-top:20px;
+    color:var(--dim);
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Project</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<section class="hero">
+<div class="hero-text">
+<h1>PORTOFOLIO</h1>
+<h2>Programmer & App Developer</h2>
+<p>Andika Putra Kharisma</p>
+
+<div class="contact">
+<p>Email: andikaputraid639@gmail.com</p>
+<p>Phone: 0895358472574</p>
+</div>
+</div>
+
+<div class="hero-img">
+<img src="foto-profil.jpg" alt="Profile">
+</div>
+</section>
+
+<section class="section">
+<h2>About Me</h2>
+<p>Saya seorang programmer dan app developer yang fokus pada pengembangan aplikasi modern, efisien, dan user-friendly.</p>
+</section>
+
+<section class="section">
+<h2>Recent Project</h2>
+
+<div class="card">
+<h3>Mobile App Development</h3>
+<p>Membangun aplikasi mobile dengan performa tinggi dan desain modern.</p>
+</div>
+
+<div class="card">
+<h3>Web Application</h3>
+<p>Mengembangkan web app interaktif dengan teknologi terbaru.</p>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Tools</h2>
+<div class="card">HTML, CSS, JavaScript</div>
+<div class="card">Figma</div>
+<div class="card">GitHub</div>
+</section>
+
+</div>
+
+</body>
+</html>
